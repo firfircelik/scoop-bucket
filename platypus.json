@@ -6,14 +6,14 @@
             "bin": [
                 "platypus.exe"
             ],
-            "hash": "990865a1d616aa57e86d81b7d38c37c4aab9b7aca22d6ee99c92291aa26bc212"
+            "hash": "8ba5587c28cfe85f8aafc4a688b89f5a11e3e87b056ce408f8039571e62625b9"
         },
         "arm64": {
             "url": "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_windows_arm64.zip",
             "bin": [
                 "platypus.exe"
             ],
-            "hash": "9c434ee844021fee313cc5a8fc815a792ee1e8e3c757d5202dd3c53f7d02e2e7"
+            "hash": "31f698020d75ae3d06ae8b8669d8995022e5d0cf8807d10df072d251306edc44"
         }
     },
     "homepage": "https://github.com/firfircelik/platypus-cli",

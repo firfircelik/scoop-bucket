@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_windows_amd64.zip",
+            "bin": [
+                "platypus.exe"
+            ],
+            "hash": "a442334ca9955ddcc179c901ad67cae6517a55d1846f23be75eb2472f9fddb8b"
+        },
+        "arm64": {
+            "url": "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_windows_arm64.zip",
+            "bin": [
+                "platypus.exe"
+            ],
+            "hash": "f1bb9692c7362652917d46d0265fbe7e4098e047e32be7d62500ed43c58fdb06"
+        }
+    },
+    "homepage": "https://github.com/firfircelik/platypus-cli",
+    "license": "MIT",
+    "description": "AI coding agent — get work done, not just conversation"
+}
